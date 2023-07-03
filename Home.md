@@ -1,0 +1,1 @@
+<textarea id="settings" rows="25" cols="50"></textarea>
